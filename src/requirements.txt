@@ -1,7 +1,7 @@
 onnxruntime-gpu
 diffusers==0.35.1
 insightface==0.7.3
-pillow==11.3.0
+pillow==12.2.0
 transformers==4.56.2
 safetensors==0.6.2
 accelerate==1.10.1
